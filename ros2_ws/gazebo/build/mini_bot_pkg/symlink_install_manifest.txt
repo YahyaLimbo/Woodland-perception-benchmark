@@ -1,0 +1,107 @@
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/urdf/mini_bot.urdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/urdf/robo.urdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/data_collection.launch.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/inference.launch.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/test_topics.launch.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/tutorial.launch.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/woodland.launch.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/rviz/robot_config.rviz
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/rviz/urdf_config.rviz
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/config/gz_bridge.yaml
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_globulus.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_redgum.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Pinus_pinaster.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/empty.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/lavander.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Leaf_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Petiole_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Trunk_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/euca_redgum.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Branch_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Leaf_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Trunk_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_glob.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_globulus.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/globulus.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/forrest_ground_03_diff_4k.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ground_remeshed.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_02_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Flower_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_02_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/lavander.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/map_model.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/model.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_Pinaster.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Leaf_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Trunk_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Leaf_01_005_texture1.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Trunk_01_005_texture1.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/pinus_pinea.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/remeseshed_test.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/model.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/rock_moss_set_02_diff_4k.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/Scot_pine.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/model.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_bark_diff_4k.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_twig_diff_4k.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/Black_Locust_wdvhberja_Mid_2K_BaseColor.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae.bak
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg.001.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg.001.jpg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather_copy.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf 1 Diffuse_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf_1_Diffuse.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer Cap 1 Diffuse_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer_Cap_1_Diffuse.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex Stem Diffuse_001.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex_Stem_Diffuse.png
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/model.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae.bak
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinaster.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinea.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/rocks.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/scot_pine.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/shrub.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/tree_heather.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/ulex.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland2.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland_rare.sdf
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/training/train_yolov8.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/data_collector.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_converter.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/inference_node.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/auto_navigator.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_cleaner.py
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/ament_index/resource_index/package_run_dependencies/mini_bot_pkg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/ament_index/resource_index/parent_prefix_path/mini_bot_pkg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.sh
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.dsv
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.sh
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.dsv
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.bash
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.sh
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.zsh
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.dsv
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/package.dsv
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/ament_index/resource_index/packages/mini_bot_pkg
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig.cmake
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig-version.cmake
+/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/package.xml

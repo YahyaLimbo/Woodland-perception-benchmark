@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+b3749eb6d87e2d8a9ec7636a8c0ed0ee CMakeFiles/mini_bot_pkg_uninstall

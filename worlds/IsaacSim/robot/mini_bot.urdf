@@ -1,0 +1,244 @@
+<?xml version="1.0"?>
+<robot name="mini_bot">
+  <material name="tire_black">
+    <color rgba="0.1 0.1 0.1 1"/>
+  </material>
+  <material name="hub_orange">
+    <color rgba="1 0.5 0 1"/>
+  </material>
+  <material name="skid_metal">
+    <color rgba="0.8 0.8 0.8 1"/>
+  </material>
+  <material name="lidar_dark">
+    <color rgba="0.15 0.15 0.2 1"/>
+  </material>
+  <material name="lidar_glass">
+    <color rgba="0.2 0.3 0.4 0.7"/>
+  </material>
+  <material name="camera_body">
+    <color rgba="0.2 0.2 0.2 1"/>
+  </material>
+  <material name="camera_lens">
+    <color rgba="0.05 0.05 0.15 0.9"/>
+  </material>
+  <material name="chassis_red">
+    <color rgba="1 0 0 1"/>
+  </material>
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <cylinder length="0.05" radius="0.07"/>
+      </geometry>
+      <material name="chassis_red"/>
+      <origin xyz="0 0 0.04"/>
+    </visual>
+    
+    <collision>
+      <geometry>
+        <cylinder length="0.05" radius="0.07"/>
+      </geometry>
+      <origin xyz="0 0 0.04"/>
+    </collision>
+    
+    <inertial>
+      <mass value="0.5"/>
+      <origin xyz="0 0 0.04"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.002"/>
+    </inertial>
+  </link>
+
+  <link name="rear_skid">
+    <visual>
+      <geometry>
+        <sphere radius="0.005"/>
+      </geometry>
+      <material name="skid_metal"/>
+    </visual>
+    <collision>
+      <geometry>
+        <sphere radius="0.005"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.05"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="skid_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="rear_skid"/>
+    <origin xyz="-0.06 0 0.005"/>
+  </joint>
+
+  <link name="right_wheel">
+    <visual>
+      <geometry>
+        <cylinder length="0.026" radius="0.032"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="hub_orange"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder length="0.02" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="tire_black"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <cylinder length="0.026" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+    </collision>
+    
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="right_wheel"/>
+    <origin xyz="0 -0.07 0.035"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <link name="left_wheel">
+    <visual>
+      <geometry>
+        <cylinder length="0.026" radius="0.032"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="hub_orange"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder length="0.02" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="tire_black"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <cylinder length="0.026" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+    </collision>
+    
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel"/>
+    <origin xyz="0 0.07 0.035"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <link name="lidar_link">
+    <visual>
+      <geometry>
+        <cylinder radius="0.045" length="0.025"/>
+      </geometry>
+      <origin xyz="0 0 -0.0075"/>
+      <material name="lidar_dark"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder radius="0.04" length="0.03"/>
+      </geometry>
+      <origin xyz="0 0 0.0125"/>
+      <material name="lidar_glass"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder radius="0.035" length="0.005"/>
+      </geometry>
+      <origin xyz="0 0 0.0275"/>
+      <material name="lidar_dark"/>
+    </visual>
+    
+    <collision>
+      <geometry>
+        <cylinder radius="0.045" length="0.04"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="lidar_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="lidar_link"/>
+    <origin xyz="0 0 0.09"/>
+  </joint>
+
+  <link name="camera_link">
+    <visual>
+      <geometry>
+        <box size="0.035 0.04 0.025"/>
+      </geometry>
+      <origin xyz="0 0 0"/>
+      <material name="camera_body"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder radius="0.012" length="0.008"/>
+      </geometry>
+      <origin xyz="0.0215 0 0" rpy="0 1.5707 0"/>
+      <material name="camera_lens"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder radius="0.01" length="0.002"/>
+      </geometry>
+      <origin xyz="0.026 0 0" rpy="0 1.5707 0"/>
+      <material name="lidar_glass"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <sphere radius="0.002"/>
+      </geometry>
+      <origin xyz="0.015 0.015 0.008"/>
+      <material name="chassis_red"/>
+    </visual>
+    
+    <collision>
+      <geometry>
+        <box size="0.035 0.04 0.025"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_link"/>
+    <origin xyz="0.075 0 0.055"/>
+  </joint>
+
+  <gazebo reference="base_link">
+    <material>Gazebo/Red</material>
+  </gazebo>
+</robot>

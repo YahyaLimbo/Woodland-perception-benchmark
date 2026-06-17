@@ -1,0 +1,9 @@
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/uninstall.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/mini_bot_pkg_uninstall.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/test.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/edit_cache.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/rebuild_cache.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/list_install_components.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/install.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/install/local.dir
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/CMakeFiles/install/strip.dir

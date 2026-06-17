@@ -1,0 +1,1 @@
+/home/sim/ros2_ws/src/mini_bot_pkg/training/train_yolov8.py

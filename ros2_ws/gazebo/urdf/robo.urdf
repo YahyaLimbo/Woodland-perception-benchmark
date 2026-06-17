@@ -1,0 +1,428 @@
+<?xml version="1.0"?>
+<robot name="mini-bot">
+
+  <material name="chassis_red">
+    <color rgba="0.8 0.1 0.1 1"/>
+  </material>
+
+  <material name="tire_black">
+    <color rgba="0.1 0.1 0.1 1"/>
+  </material>
+  <material name="hub_orange">
+    <color rgba="1 0.5 0 1"/>
+  </material>
+  <material name="skid_metal">
+    <color rgba="0.8 0.8 0.8 1"/>
+  </material>
+  <material name="lidar_dark">
+    <color rgba="0.15 0.15 0.2 1"/>
+  </material>
+  <material name="lidar_glass">
+    <color rgba="0.2 0.3 0.4 0.7"/>
+  </material>
+  <material name="camera_body">
+    <color rgba="0.2 0.2 0.2 1"/>
+  </material>
+  <material name="camera_lens">
+    <color rgba="0.05 0.05 0.15 0.9"/>
+  </material>
+
+  <link name="base_footprint"/>
+
+  <joint name="base_joint" type="fixed">
+    <parent link="base_footprint"/>
+    <child link="base_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </joint>
+
+  <link name="base_link">
+    <visual>
+      <geometry>
+        <cylinder length="0.05" radius="0.07"/>
+      </geometry>
+      <material name="chassis_red"/>
+      <origin xyz="0 0 0.04"/>
+    </visual>
+    
+    <collision>
+      <geometry>
+        <cylinder length="0.05" radius="0.07"/>
+      </geometry>
+      <origin xyz="0 0 0.04"/>
+    </collision>
+    
+    <inertial>
+      <mass value="0.5"/>
+      <origin xyz="0 0 0.04"/>
+      <inertia ixx="0.001" ixy="0" ixz="0" iyy="0.001" iyz="0" izz="0.002"/>
+    </inertial>
+  </link>
+
+  <link name="rear_skid">
+    <visual>
+      <geometry>
+        <sphere radius="0.005"/>
+      </geometry>
+      <material name="skid_metal"/>
+    </visual>
+    <collision>
+      <geometry>
+        <sphere radius="0.005"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.05"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="skid_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="rear_skid"/>
+    <origin xyz="-0.06 0 0.005"/>
+  </joint>
+
+  <link name="right_wheel">
+    <visual>
+      <geometry>
+        <cylinder length="0.026" radius="0.032"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="hub_orange"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder length="0.02" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="tire_black"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <cylinder length="0.026" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+    </collision>
+    
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="right_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="right_wheel"/>
+    <origin xyz="0 -0.07 0.035"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <link name="left_wheel">
+    <visual>
+      <geometry>
+        <cylinder length="0.026" radius="0.032"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="hub_orange"/>
+    </visual>
+    
+    <visual>
+      <geometry>
+        <cylinder length="0.02" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+      <material name="tire_black"/>
+    </visual>
+
+    <collision>
+      <geometry>
+        <cylinder length="0.026" radius="0.035"/>
+      </geometry>
+      <origin rpy="1.5707 0 0" xyz="0 0 0"/>
+    </collision>
+    
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0" ixz="0" iyy="0.0001" iyz="0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel"/>
+    <origin xyz="0 0.07 0.035"/>
+    <axis xyz="0 1 0"/>
+  </joint>
+
+  <!-- Enhanced Lidar Link with multiple visual components -->
+  <link name="lidar_link">
+    <!-- Base/housing - dark matte finish -->
+    <visual>
+      <geometry>
+        <cylinder radius="0.045" length="0.025"/>
+      </geometry>
+      <origin xyz="0 0 -0.0075"/>
+      <material name="lidar_dark"/>
+    </visual>
+    
+    <!-- Rotating sensor dome - translucent -->
+    <visual>
+      <geometry>
+        <cylinder radius="0.04" length="0.03"/>
+      </geometry>
+      <origin xyz="0 0 0.0125"/>
+      <material name="lidar_glass"/>
+    </visual>
+    
+    <!-- Top cap detail -->
+    <visual>
+      <geometry>
+        <cylinder radius="0.035" length="0.005"/>
+      </geometry>
+      <origin xyz="0 0 0.0275"/>
+      <material name="lidar_dark"/>
+    </visual>
+    
+    <collision>
+      <geometry>
+        <cylinder radius="0.045" length="0.04"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.1"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="lidar_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="lidar_link"/>
+    <origin xyz="0 0 0.09"/>
+  </joint>
+
+  <!-- Enhanced Camera Link with realistic design -->
+  <link name="camera_link">
+    <!-- Camera body/housing -->
+    <visual>
+      <geometry>
+        <box size="0.035 0.04 0.025"/>
+      </geometry>
+      <origin xyz="0 0 0"/>
+      <material name="camera_body"/>
+    </visual>
+    
+    <!-- Lens cylinder -->
+    <visual>
+      <geometry>
+        <cylinder radius="0.012" length="0.008"/>
+      </geometry>
+      <origin xyz="0.0215 0 0" rpy="0 1.5707 0"/>
+      <material name="camera_lens"/>
+    </visual>
+    
+    <!-- Lens glass/cover -->
+    <visual>
+      <geometry>
+        <cylinder radius="0.01" length="0.002"/>
+      </geometry>
+      <origin xyz="0.026 0 0" rpy="0 1.5707 0"/>
+      <material name="lidar_glass"/>
+    </visual>
+    
+    <!-- Small indicator light -->
+    <visual>
+      <geometry>
+        <sphere radius="0.002"/>
+      </geometry>
+      <origin xyz="0.015 0.015 0.008"/>
+      <material name="chassis_red"/>
+    </visual>
+    
+    <collision>
+      <geometry>
+        <box size="0.035 0.04 0.025"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.01"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+
+  <joint name="camera_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="camera_link"/>
+    <origin xyz="0.075 0 0.055"/>
+  </joint>
+
+  <!-- Gazebo material colors -->
+  <gazebo reference="base_link">
+    <material>Gazebo/Red</material>
+  </gazebo>
+  <gazebo reference="right_wheel">
+    <material>Gazebo/Orange</material>
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="left_wheel">
+    <material>Gazebo/Orange</material>
+    <mu1>1.0</mu1>
+    <mu2>1.0</mu2>
+  </gazebo>
+  <gazebo reference="rear_skid">
+    <material>Gazebo/Grey</material>
+    <mu1>0.01</mu1>
+    <mu2>0.01</mu2>
+  </gazebo>
+  <gazebo reference="lidar_link">
+    <material>Gazebo/DarkGrey</material>
+  </gazebo>
+  <gazebo reference="camera_link">
+    <material>Gazebo/Grey</material>
+  </gazebo>
+
+  <!-- Gazebo (Gz) Plugins -->
+  <gazebo>
+    <!-- System Plugins -->
+    <plugin filename="libgz-sim-sensors-system.so" 
+            name="gz::sim::systems::Sensors">
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    
+    <plugin filename="libgz-sim-joint-state-publisher-system.so" 
+            name="gz::sim::systems::JointStatePublisher">
+    </plugin>
+
+    <plugin filename="libgz-sim-pose-publisher-system.so"
+            name="gz::sim::systems::PosePublisher">
+      <publish_link_pose>true</publish_link_pose>
+      <publish_collision_pose>false</publish_collision_pose>
+      <publish_visual_pose>false</publish_visual_pose>
+      <publish_nested_model_pose>true</publish_nested_model_pose>
+      <update_rate>20</update_rate>
+    </plugin>
+
+    <plugin filename="libgz-sim-imu-system.so"
+            name="gz::sim::systems::Imu">
+    </plugin>
+
+    <plugin filename="libgz-sim-diff-drive-system.so"
+            name="gz::sim::systems::DiffDrive">
+      <left_joint>left_wheel_joint</left_joint>
+      <right_joint>right_wheel_joint</right_joint>
+      <wheel_separation>0.14</wheel_separation>
+      <wheel_radius>0.035</wheel_radius>
+      <odom_publish_frequency>20</odom_publish_frequency>
+      <topic>/cmd_vel</topic>
+      <odom_topic>/model/mini_bot/odometry</odom_topic>
+      <tf_topic>/model/mini_bot/tf</tf_topic>
+      <frame_id>odom</frame_id>
+      <child_frame_id>base_footprint</child_frame_id>
+    </plugin>
+  </gazebo>
+
+  <!-- Lidar Sensor -->
+  <gazebo reference="lidar_link">
+    <sensor name="lidar" type="gpu_lidar">
+      <update_rate>10</update_rate>
+      <topic>lidar</topic>
+      <gz_frame_id>lidar_link</gz_frame_id>
+      <lidar>
+        <scan>
+          <horizontal>
+            <samples>360</samples>
+            <resolution>1</resolution>
+            <min_angle>-3.14</min_angle>
+            <max_angle>3.14</max_angle>
+          </horizontal>
+        </scan>
+        <range>
+          <min>0.1</min>
+          <max>10.0</max>
+          <resolution>0.01</resolution>
+        </range>
+      </lidar>
+    </sensor>
+  </gazebo>
+
+  <!-- Camera sensor -->
+  <gazebo reference="camera_link">
+    <sensor name="camera" type="camera">
+      <update_rate>10.0</update_rate>
+      <gz_frame_id>camera_link</gz_frame_id>
+      <camera>
+        <horizontal_fov>1.089</horizontal_fov>
+        <image>
+            <format>R8G8B8</format>
+            <width>640</width>
+            <height>480</height>
+        </image>
+        <clip>
+            <near>0.05</near>
+            <far>50.0</far>
+        </clip>
+      </camera>
+      <topic>camera/image_raw</topic>
+    </sensor>
+    <sensor name="semantic_segmentation_camera" type="segmentation">
+        <topic>semantic_segmentation</topic>
+        <camera>
+            <segmentation_type>semantic</segmentation_type>
+            <horizontal_fov>1.089</horizontal_fov>
+            <image>
+                <width>640</width>
+                <height>480</height>
+            </image>
+            <clip>
+                <near>0.05</near>
+                <far>50.0</far>
+            </clip>
+        </camera>
+        <always_on>1</always_on>
+        <update_rate>10.0</update_rate>
+        <visualize>true</visualize>
+    </sensor>
+    <sensor name="depth_camera" type="depth_camera">
+        <update_rate>10.0</update_rate>
+        <topic>depth_camera/image_raw</topic>
+        <camera>
+            <horizontal_fov>1.089</horizontal_fov>
+            <image>
+                <width>640</width>
+                <height>480</height>
+                <format>R_FLOAT32</format>
+            </image>
+            <clip>
+                <near>0.05</near>
+                <far>50.0</far>
+            </clip>
+        </camera>
+        <always_on>1</always_on>
+    </sensor>
+  </gazebo>
+
+  <!-- IMU Sensor -->
+  <gazebo reference="base_link">
+    <sensor name="imu" type="imu">
+        <update_rate>100.0</update_rate>
+        <topic>imu</topic>
+        <gz_frame_id>base_link</gz_frame_id>
+        <always_on>1</always_on>
+        <imu>
+            <angular_velocity>
+                <x><noise type="gaussian"><mean>0</mean><stddev>0.001</stddev></noise></x>
+                <y><noise type="gaussian"><mean>0</mean><stddev>0.001</stddev></noise></y>
+                <z><noise type="gaussian"><mean>0</mean><stddev>0.001</stddev></noise></z>
+            </angular_velocity>
+            <linear_acceleration>
+                <x><noise type="gaussian"><mean>0</mean><stddev>0.01</stddev></noise></x>
+                <y><noise type="gaussian"><mean>0</mean><stddev>0.01</stddev></noise></y>
+                <z><noise type="gaussian"><mean>0</mean><stddev>0.01</stddev></noise></z>
+            </linear_acceleration>
+        </imu>
+    </sensor>
+  </gazebo>
+</robot>
+

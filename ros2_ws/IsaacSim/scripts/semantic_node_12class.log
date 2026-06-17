@@ -1,0 +1,29 @@
+=============================================================
+  Starting Semantic Segmentation — Isaac Sim (12-Class)
+=============================================================
+  Node:  /media/yahya/SEAGATE/N1140313_FYP_files/ros2_ws/IsaacSim/scripts/semantic_node_isaac.py
+  Model: /media/yahya/SEAGATE/N1140313_FYP_files/realitygap/models/isaac_fpn_12class/model_final.pth
+  Topic: /camera_raw
+  Flags: fix_sky=True, smooth=True, QoS=BestEffort
+=============================================================
+[INFO] [1777513613.852106855] [semantic_segmentation]: Loading Semantic FPN model from: /media/yahya/SEAGATE/N1140313_FYP_files/realitygap/models/isaac_fpn_12class/model_final.pth
+[INFO] [1777513620.479873888] [semantic_segmentation]: Model loaded on cuda:0
+[INFO] [1777513620.485748650] [semantic_segmentation]: Semantic Segmentation Node initialized
+[INFO] [1777513620.486250547] [semantic_segmentation]:   Subscribing to: /camera_raw (Best Effort QoS)
+[INFO] [1777513620.486728234] [semantic_segmentation]:   Classes: 12
+[INFO] [1777513620.487225811] [semantic_segmentation]:   Post-processing: sky_fix=True, smooth=True
+[INFO] [1777513620.487733648] [semantic_segmentation]:   Publishing overlay:    /semantic_segmentation/visualization
+[INFO] [1777514532.118984673] [semantic_segmentation]: First frame received! Inference running. Image size: 1280x720, Inference: 384ms
+[INFO] [1777514540.790242070] [semantic_segmentation]: Frame 30: 17ms (avg: 30ms, 33.6 FPS)
+[INFO] [1777514549.294239510] [semantic_segmentation]: Frame 60: 17ms (avg: 24ms, 42.3 FPS)
+[INFO] [1777514557.815992910] [semantic_segmentation]: Frame 90: 18ms (avg: 21ms, 46.6 FPS)
+[INFO] [1777514566.373756694] [semantic_segmentation]: Frame 120: 17ms (avg: 20ms, 48.9 FPS)
+[INFO] [1777514574.890449702] [semantic_segmentation]: Frame 150: 18ms (avg: 20ms, 50.5 FPS)
+[INFO] [1777514583.459087275] [semantic_segmentation]: Frame 180: 24ms (avg: 20ms, 50.4 FPS)
+[INFO] [1777514593.877962321] [semantic_segmentation]: Frame 210: 42ms (avg: 21ms, 47.9 FPS)
+[INFO] [1777514607.752009687] [semantic_segmentation]: Frame 240: 22ms (avg: 22ms, 45.8 FPS)
+[INFO] [1777514617.643387715] [semantic_segmentation]: Frame 270: 17ms (avg: 23ms, 44.4 FPS)
+[INFO] [1777514626.160568257] [semantic_segmentation]: Frame 300: 16ms (avg: 22ms, 45.4 FPS)
+[INFO] [1777514634.713224877] [semantic_segmentation]: Frame 330: 17ms (avg: 22ms, 46.3 FPS)
+[INFO] [1777514643.232059277] [semantic_segmentation]: Frame 360: 17ms (avg: 21ms, 47.1 FPS)
+[INFO] [1777514651.753432912] [semantic_segmentation]: Frame 390: 16ms (avg: 21ms, 47.8 FPS)

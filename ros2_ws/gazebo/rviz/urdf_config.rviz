@@ -1,0 +1,116 @@
+Panels:
+  - Class: rviz_common/Displays
+    Expanded:
+      - /RobotModel
+      - /LaserScan
+      - /Image
+    Name: Displays
+    PropertyTree:
+      RobotModel:
+        Alpha: 0.5
+        Collision Enabled: 0
+        Link Tree:
+          {}
+        Robot Description: /robot_description
+        TF Prefix: ""
+        Current State:
+          Enabled: 1
+          Highlight Color: 
+            a: 0.5
+            b: 1
+            g: 0
+            r: 1
+          Robot Alpha: 0.5
+          Start State: true
+          Texture: true
+          Tint Color: 
+            a: 0.0
+            b: 0.0
+            g: 0.0
+            r: 0.0
+        Visual Enabled: 1
+    TopLevelExtensions:
+      auto_start: true
+      render_panel: true
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/RobotModel
+      Enabled: true
+      Name: RobotModel
+      Offset:
+        X: 0
+        Y: 0
+        Z: 0
+      Robot Description: /robot_description
+      TF Prefix: ""
+      Use Fixed Frame: true
+      Use Robot State: true
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Marker Scale: 1
+      Show Arrows: true
+      Show Names: true
+      Show Axes: true
+      Show Paths: false
+      Frame Timeout: 2
+      Update Interval: 0
+    - Class: rviz_default_plugins/LaserScan
+      Enabled: true
+      Name: LaserScan
+      Topic: /lidar
+      Queue Size: 10
+      Selectable: true
+      Use Fixed Frame: true
+      Color Transformer: FlatColor
+      Color: 255 0 0
+      Size (m): 0.1
+      Style: Flat Squares
+    - Class: rviz_default_plugins/Image
+      Enabled: true
+      Name: Image
+      Topic: /camera/image_raw
+      Queue Size: 2
+      Transport Hint: raw
+  Global Options:
+    Background Color: 48 58 64
+    Fixed Frame: odom
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/Select
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 1.5
+      Enable Stereo: false
+      Focal Point: 0 0 0
+      Yaw: 0
+      Pitch: 0
+      Target Frame: <Fixed Frame>
+    Saved: ~
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 600
+  Hide Rate: true
+  Lidar:
+    collapsed: false
+  MoveCamera:
+    collapsed: false
+  Selection:
+    collapsed: false
+  State:
+    Name: ""
+  Time:
+    collapsed: false
+  Tool Bar:
+    collapsed: false
+  Views:
+    collapsed: false
+  Width: 800
+  X: 0
+  Y: 0

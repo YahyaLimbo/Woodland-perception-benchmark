@@ -1,0 +1,109 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/urdf/mini_bot.urdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/urdf/robo.urdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/data_collection.launch.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/inference.launch.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/test_topics.launch.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/tutorial.launch.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/launch/woodland.launch.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/rviz/robot_config.rviz
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/rviz/urdf_config.rviz
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/config/gz_bridge.yaml
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_globulus.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_redgum.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Pinus_pinaster.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/empty.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/lavander.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Leaf_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Petiole_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Trunk_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/euca_redgum.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Branch_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Leaf_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Trunk_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_glob.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_globulus.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/globulus.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/forrest_ground_03_diff_4k.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ground_remeshed.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_02_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Flower_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_02_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/lavander.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/map_model.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/model.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_Pinaster.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Leaf_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Trunk_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Leaf_01_005_texture1.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Trunk_01_005_texture1.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/pinus_pinea.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/remeseshed_test.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/model.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/rock_moss_set_02_diff_4k.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/Scot_pine.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/model.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_bark_diff_4k.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_twig_diff_4k.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/Black_Locust_wdvhberja_Mid_2K_BaseColor.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae.bak
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg.001.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg.001.jpg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather_copy.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf 1 Diffuse_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf_1_Diffuse.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer Cap 1 Diffuse_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer_Cap_1_Diffuse.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex Stem Diffuse_001.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex_Stem_Diffuse.png
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/model.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae.bak
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinaster.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinea.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/rocks.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/scot_pine.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/shrub.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/tree_heather.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/ulex.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland2.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland_rare.sdf
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/training/train_yolov8.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/data_collector.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_converter.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/inference_node.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/auto_navigator.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_cleaner.py
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/ament_index/resource_index/package_run_dependencies/mini_bot_pkg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/ament_index/resource_index/parent_prefix_path/mini_bot_pkg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.sh
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.dsv
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.bash
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.sh
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.zsh
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.dsv
+-- Symlinking: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/package.dsv
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/ament_index/resource_index/packages/mini_bot_pkg
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig.cmake
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig-version.cmake
+-- Up-to-date symlink: /home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg/share/mini_bot_pkg/package.xml

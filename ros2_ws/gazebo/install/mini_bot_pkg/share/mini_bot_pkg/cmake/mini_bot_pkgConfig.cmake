@@ -1,0 +1,1 @@
+/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg/ament_cmake_core/mini_bot_pkgConfig.cmake

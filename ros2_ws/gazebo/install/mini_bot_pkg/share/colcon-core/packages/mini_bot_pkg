@@ -1,0 +1,1 @@
+cv_bridge:gazebo_ros:joint_state_publisher:joint_state_publisher_gui:python3-numpy:python3-opencv:rclpy:robot_state_publisher:ros2launch:rviz2:urdf:vision_msgs:xacro

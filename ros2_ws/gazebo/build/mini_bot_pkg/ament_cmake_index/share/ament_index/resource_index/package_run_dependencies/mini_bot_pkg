@@ -1,0 +1,1 @@
+urdf;xacro;robot_state_publisher;joint_state_publisher;joint_state_publisher_gui;gazebo_ros;rviz2;rclpy;cv_bridge;vision_msgs;ros2launch;python3-opencv;python3-numpy;ament_lint_auto;ament_lint_common

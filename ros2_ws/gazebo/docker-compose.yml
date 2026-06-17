@@ -1,0 +1,27 @@
+services:
+  gazebo:
+    build: .
+    image: mini_bot_pkg-gazebo
+    container_name: gazebo_jazzy
+    privileged: true
+    network_mode: host
+    environment:
+      - DISPLAY=${DISPLAY}
+      - XDG_RUNTIME_DIR=/tmp/runtime-sim
+      - QT_X11_NO_MITSHM=1
+      - MESA_LOADER_DRIVER_OVERRIDE=iris
+      - LIBGL_ALWAYS_INDIRECT=0
+      - GZ_RENDER_ENGINE=ogre2
+      - VK_ICD_FILENAMES=/usr/share/vulkan/icd.d/intel_icd.x86_64.json
+
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - .:/home/sim/ros2_ws/src/mini_bot_pkg # Mount the entire current directory as a package
+    devices:
+      - /dev/dri:/dev/dri
+    group_add:
+      - video
+      - render
+    stdin_open: true
+    tty: true
+    command: /bin/bash

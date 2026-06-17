@@ -1,0 +1,2 @@
+Invoking command in '/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg': /usr/bin/cmake /home/sim/ros2_ws/src/mini_bot_pkg -DCMAKE_INSTALL_PREFIX=/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg
+Invoked command in '/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg' returned '1': /usr/bin/cmake /home/sim/ros2_ws/src/mini_bot_pkg -DCMAKE_INSTALL_PREFIX=/home/sim/ros2_ws/src/mini_bot_pkg/install/mini_bot_pkg

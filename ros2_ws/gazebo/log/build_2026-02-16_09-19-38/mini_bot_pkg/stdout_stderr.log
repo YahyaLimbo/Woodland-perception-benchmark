@@ -1,0 +1,142 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/build_ws/build/mini_bot_pkg
+-- Install configuration: ""
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/urdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/urdf/mini_bot.urdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/urdf/robo.urdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/data_collection.launch.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/inference.launch.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/test_topics.launch.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/tutorial.launch.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/woodland.launch.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/rviz
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/rviz/robot_config.rviz
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/rviz/urdf_config.rviz
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/config
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/config/gz_bridge.yaml
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/empty.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_globulus.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_redgum.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/lavander.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Branch_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Leaf_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Trunk_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_glob.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_globulus.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/globulus.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/euca_redgum.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Leaf_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Petiole_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Trunk_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/forrest_ground_03_diff_4k.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ground_remeshed.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/lavander.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_02_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Flower_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_02_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/map_model.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/model.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_Pinaster.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Leaf_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Trunk_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/pinus_pinea.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Leaf_01_005_texture1.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Trunk_01_005_texture1.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/remeseshed_test.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/model.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/rock_moss_set_02_diff_4k.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/model.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_bark_diff_4k.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_twig_diff_4k.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/Scot_pine.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/Black_Locust_wdvhberja_Mid_2K_BaseColor.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae.bak
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg.001.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg.001.jpg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather_copy.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf 1 Diffuse_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf_1_Diffuse.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/model.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer Cap 1 Diffuse_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer_Cap_1_Diffuse.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex Stem Diffuse_001.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae.bak
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex_Stem_Diffuse.png
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Pinus_pinaster.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinaster.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinea.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/rocks.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/scot_pine.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/shrub.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/tree_heather.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/ulex.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland2.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland_rare.sdf
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/training
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/training/train_yolov8.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/data_collector.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_converter.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/inference_node.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/auto_navigator.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_cleaner.py
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/ament_index/resource_index/package_run_dependencies/mini_bot_pkg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/ament_index/resource_index/parent_prefix_path/mini_bot_pkg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.sh
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.dsv
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.sh
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.dsv
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.bash
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.sh
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.zsh
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.dsv
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/package.dsv
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/ament_index/resource_index/packages/mini_bot_pkg
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig.cmake
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig-version.cmake
+-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/package.xml

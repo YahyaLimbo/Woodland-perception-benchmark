@@ -1,0 +1,4 @@
+Invoking command in '/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg -- -j16 -l16
+Invoked command in '/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg -- -j16 -l16
+Invoking command in '/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg
+Invoked command in '/home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/sim/ros2_ws/src/mini_bot_pkg/build/mini_bot_pkg

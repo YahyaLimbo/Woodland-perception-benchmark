@@ -1,0 +1,4 @@
+source;share/mini_bot_pkg/local_setup.bash
+source;share/mini_bot_pkg/local_setup.dsv
+source;share/mini_bot_pkg/local_setup.sh
+source;share/mini_bot_pkg/local_setup.zsh

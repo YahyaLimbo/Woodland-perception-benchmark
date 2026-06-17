@@ -1,0 +1,281 @@
+[0.000000] (-) TimerEvent: {}
+[0.000167] (mini_bot_pkg) JobQueued: {'identifier': 'mini_bot_pkg', 'dependencies': OrderedDict()}
+[0.000205] (mini_bot_pkg) JobStarted: {'identifier': 'mini_bot_pkg'}
+[0.013619] (mini_bot_pkg) JobProgress: {'identifier': 'mini_bot_pkg', 'progress': 'cmake'}
+[0.014128] (mini_bot_pkg) Command: {'cmd': ['/usr/bin/cmake', '/home/sim/ros2_ws/src/mini_bot_pkg', '-DCMAKE_INSTALL_PREFIX=/tmp/build_ws/install/mini_bot_pkg'], 'cwd': '/tmp/build_ws/build/mini_bot_pkg', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'Yahya', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sim', 'OLDPWD': '/home/sim/ros2_ws/src/mini_bot_pkg', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'TERM': 'xterm', 'LIBGL_ALWAYS_INDIRECT': '0', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'XDG_RUNTIME_DIR': '/tmp/runtime-sim', 'DISPLAY': ':1', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/home/sim/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/tmp/build_ws/build/mini_bot_pkg', 'GZ_RENDER_ENGINE': 'ogre2', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099688] (-) TimerEvent: {}
+[0.199861] (-) TimerEvent: {}
+[0.300034] (-) TimerEvent: {}
+[0.365011] (mini_bot_pkg) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.400100] (-) TimerEvent: {}
+[0.483004] (mini_bot_pkg) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.500169] (-) TimerEvent: {}
+[0.504332] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.600267] (-) TimerEvent: {}
+[0.617349] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.626479] (mini_bot_pkg) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.626950] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.627473] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.638186] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.700336] (-) TimerEvent: {}
+[0.747239] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.756451] (mini_bot_pkg) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.756717] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.757176] (mini_bot_pkg) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.766986] (mini_bot_pkg) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.800394] (-) TimerEvent: {}
+[0.900538] (-) TimerEvent: {}
+[0.936540] (mini_bot_pkg) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.000598] (-) TimerEvent: {}
+[1.100729] (-) TimerEvent: {}
+[1.191464] (mini_bot_pkg) StdoutLine: {'line': b'-- Configuring done (1.0s)\n'}
+[1.196113] (mini_bot_pkg) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.200791] (-) TimerEvent: {}
+[1.200875] (mini_bot_pkg) StdoutLine: {'line': b'-- Build files have been written to: /tmp/build_ws/build/mini_bot_pkg\n'}
+[1.205324] (mini_bot_pkg) CommandEnded: {'returncode': 0}
+[1.205632] (mini_bot_pkg) JobProgress: {'identifier': 'mini_bot_pkg', 'progress': 'build'}
+[1.206043] (mini_bot_pkg) Command: {'cmd': ['/usr/bin/cmake', '--build', '/tmp/build_ws/build/mini_bot_pkg', '--', '-j16', '-l16'], 'cwd': '/tmp/build_ws/build/mini_bot_pkg', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'Yahya', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sim', 'OLDPWD': '/home/sim/ros2_ws/src/mini_bot_pkg', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'TERM': 'xterm', 'LIBGL_ALWAYS_INDIRECT': '0', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'XDG_RUNTIME_DIR': '/tmp/runtime-sim', 'DISPLAY': ':1', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/home/sim/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/tmp/build_ws/build/mini_bot_pkg', 'GZ_RENDER_ENGINE': 'ogre2', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.253144] (mini_bot_pkg) CommandEnded: {'returncode': 0}
+[1.253612] (mini_bot_pkg) JobProgress: {'identifier': 'mini_bot_pkg', 'progress': 'install'}
+[1.263879] (mini_bot_pkg) Command: {'cmd': ['/usr/bin/cmake', '--install', '/tmp/build_ws/build/mini_bot_pkg'], 'cwd': '/tmp/build_ws/build/mini_bot_pkg', 'env': OrderedDict({'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': 'Yahya', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/sim', 'OLDPWD': '/home/sim/ros2_ws/src/mini_bot_pkg', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'NVIDIA_DRIVER_CAPABILITIES': 'all', 'TERM': 'xterm', 'LIBGL_ALWAYS_INDIRECT': '0', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'XDG_RUNTIME_DIR': '/tmp/runtime-sim', 'DISPLAY': ':1', 'LANG': 'C.UTF-8', 'XAUTHORITY': '/home/sim/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/tmp/build_ws/build/mini_bot_pkg', 'GZ_RENDER_ENGINE': 'ogre2', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.274091] (mini_bot_pkg) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.274190] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/urdf\n'}
+[1.285029] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/urdf/mini_bot.urdf\n'}
+[1.287167] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/urdf/robo.urdf\n'}
+[1.299320] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch\n'}
+[1.300848] (-) TimerEvent: {}
+[1.311925] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/data_collection.launch.py\n'}
+[1.324441] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/inference.launch.py\n'}
+[1.346597] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/test_topics.launch.py\n'}
+[1.362344] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/tutorial.launch.py\n'}
+[1.374080] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/launch/woodland.launch.py\n'}
+[1.391805] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/rviz\n'}
+[1.392387] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/rviz/robot_config.rviz\n'}
+[1.393954] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/rviz/urdf_config.rviz\n'}
+[1.394484] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/config\n'}
+[1.394910] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/config/gz_bridge.yaml\n'}
+[1.400911] (-) TimerEvent: {}
+[1.403633] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds\n'}
+[1.439112] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/empty.sdf\n'}
+[1.439819] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_globulus.sdf\n'}
+[1.456696] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Euca_redgum.sdf\n'}
+[1.458244] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/lavander.sdf\n'}
+[1.469553] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes\n'}
+[1.477689] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus\n'}
+[1.478430] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Branch_01_albedo.jpg\n'}
+[1.497178] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Leaf_01_albedo.jpg\n'}
+[1.500973] (-) TimerEvent: {}
+[1.578664] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/Eucalyptus_globulus_01_Trunk_01_albedo.jpg\n'}
+[1.601055] (-) TimerEvent: {}
+[1.701184] (-) TimerEvent: {}
+[1.703860] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_glob.dae\n'}
+[1.801253] (-) TimerEvent: {}
+[1.901388] (-) TimerEvent: {}
+[2.000754] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/euc_globulus.dae\n'}
+[2.001467] (-) TimerEvent: {}
+[2.101609] (-) TimerEvent: {}
+[2.201751] (-) TimerEvent: {}
+[2.301892] (-) TimerEvent: {}
+[2.402033] (-) TimerEvent: {}
+[2.407550] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_globulus/globulus.dae\n'}
+[2.502102] (-) TimerEvent: {}
+[2.602233] (-) TimerEvent: {}
+[2.702364] (-) TimerEvent: {}
+[2.802493] (-) TimerEvent: {}
+[2.879705] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum\n'}
+[2.880363] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/euca_redgum.dae\n'}
+[2.902571] (-) TimerEvent: {}
+[3.002702] (-) TimerEvent: {}
+[3.102830] (-) TimerEvent: {}
+[3.203007] (-) TimerEvent: {}
+[3.303140] (-) TimerEvent: {}
+[3.387325] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Leaf_01_albedo.jpg\n'}
+[3.403219] (-) TimerEvent: {}
+[3.462363] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Petiole_01_albedo.jpg\n'}
+[3.475497] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/Euca_RedGum/MT_PM_V124_Eucalyptus_camaldulensis_01_Trunk_01_albedo.jpg\n'}
+[3.503298] (-) TimerEvent: {}
+[3.596006] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/forrest_ground_03_diff_4k.png\n'}
+[3.603378] (-) TimerEvent: {}
+[3.703829] (-) TimerEvent: {}
+[3.804189] (-) TimerEvent: {}
+[3.904551] (-) TimerEvent: {}
+[4.004679] (-) TimerEvent: {}
+[4.104987] (-) TimerEvent: {}
+[4.205116] (-) TimerEvent: {}
+[4.305421] (-) TimerEvent: {}
+[4.405829] (-) TimerEvent: {}
+[4.506183] (-) TimerEvent: {}
+[4.508230] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ground_remeshed.dae\n'}
+[4.586041] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander\n'}
+[4.587979] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/lavander.dae\n'}
+[4.606453] (-) TimerEvent: {}
+[4.706595] (-) TimerEvent: {}
+[4.767890] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_01_albedo.jpg\n'}
+[4.768598] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Branch_02_albedo.jpg\n'}
+[4.769133] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Flower_01_albedo.jpg\n'}
+[4.799916] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_01_albedo.jpg\n'}
+[4.806864] (-) TimerEvent: {}
+[4.822352] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/lavander/Lavandula_stoechas_01_Leaf_02_albedo.jpg\n'}
+[4.851392] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/map_model.sdf\n'}
+[4.865888] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/model.dae\n'}
+[4.906946] (-) TimerEvent: {}
+[5.007258] (-) TimerEvent: {}
+[5.107404] (-) TimerEvent: {}
+[5.207847] (-) TimerEvent: {}
+[5.308172] (-) TimerEvent: {}
+[5.408491] (-) TimerEvent: {}
+[5.508874] (-) TimerEvent: {}
+[5.609198] (-) TimerEvent: {}
+[5.709520] (-) TimerEvent: {}
+[5.809866] (-) TimerEvent: {}
+[5.910191] (-) TimerEvent: {}
+[6.010333] (-) TimerEvent: {}
+[6.110474] (-) TimerEvent: {}
+[6.210616] (-) TimerEvent: {}
+[6.310938] (-) TimerEvent: {}
+[6.411081] (-) TimerEvent: {}
+[6.511393] (-) TimerEvent: {}
+[6.595308] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster\n'}
+[6.595818] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_Pinaster.dae\n'}
+[6.611663] (-) TimerEvent: {}
+[6.711805] (-) TimerEvent: {}
+[6.753975] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Leaf_01_albedo.jpg\n'}
+[6.811887] (-) TimerEvent: {}
+[6.824472] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinaster/Pinus_pinaster_01_Trunk_01_albedo.jpg\n'}
+[6.911969] (-) TimerEvent: {}
+[6.972017] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea\n'}
+[6.972236] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/pinus_pinea.dae\n'}
+[7.012050] (-) TimerEvent: {}
+[7.112375] (-) TimerEvent: {}
+[7.209050] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Leaf_01_005_texture1.jpg\n'}
+[7.212455] (-) TimerEvent: {}
+[7.259730] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/pinus_pinea/Pinus_pinea_01_Trunk_01_005_texture1.jpg\n'}
+[7.312536] (-) TimerEvent: {}
+[7.412908] (-) TimerEvent: {}
+[7.513223] (-) TimerEvent: {}
+[7.613540] (-) TimerEvent: {}
+[7.619118] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/remeseshed_test.dae\n'}
+[7.702798] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks\n'}
+[7.703059] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/model.dae\n'}
+[7.704528] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/rocks/rock_moss_set_02_diff_4k.jpg\n'}
+[7.713916] (-) TimerEvent: {}
+[7.779328] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine\n'}
+[7.780153] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/model.dae\n'}
+[7.814172] (-) TimerEvent: {}
+[7.914502] (-) TimerEvent: {}
+[8.014935] (-) TimerEvent: {}
+[8.057459] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_bark_diff_4k.png\n'}
+[8.115193] (-) TimerEvent: {}
+[8.215535] (-) TimerEvent: {}
+[8.315969] (-) TimerEvent: {}
+[8.416334] (-) TimerEvent: {}
+[8.516740] (-) TimerEvent: {}
+[8.613438] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/pine_sapling_small_twig_diff_4k.png\n'}
+[8.616990] (-) TimerEvent: {}
+[8.717352] (-) TimerEvent: {}
+[8.817554] (-) TimerEvent: {}
+[8.917973] (-) TimerEvent: {}
+[9.018354] (-) TimerEvent: {}
+[9.092461] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/scot_pine/Scot_pine.dae\n'}
+[9.118432] (-) TimerEvent: {}
+[9.181246] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub\n'}
+[9.182205] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/Black_Locust_wdvhberja_Mid_2K_BaseColor.jpg\n'}
+[9.218735] (-) TimerEvent: {}
+[9.223083] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae\n'}
+[9.278803] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/shrub/model.dae.bak\n'}
+[9.318844] (-) TimerEvent: {}
+[9.325543] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather\n'}
+[9.344917] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg\n'}
+[9.352338] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Leaf_01_albedo.jpg.001.jpg\n'}
+[9.375645] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg\n'}
+[9.396526] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/Erica_arborea_01_Trunk_02_albedo.jpg.001.jpg\n'}
+[9.413222] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather.dae\n'}
+[9.418855] (-) TimerEvent: {}
+[9.519029] (-) TimerEvent: {}
+[9.619238] (-) TimerEvent: {}
+[9.719428] (-) TimerEvent: {}
+[9.771161] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/tree_heather/tree_heather_copy.dae\n'}
+[9.819489] (-) TimerEvent: {}
+[9.919654] (-) TimerEvent: {}
+[10.019861] (-) TimerEvent: {}
+[10.120066] (-) TimerEvent: {}
+[10.151076] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex\n'}
+[10.155909] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2.png\n'}
+[10.211389] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Dead Petal 2_001.png\n'}
+[10.220126] (-) TimerEvent: {}
+[10.234403] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf 1 Diffuse_001.png\n'}
+[10.257287] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Leaf_1_Diffuse.png\n'}
+[10.271709] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/model.dae\n'}
+[10.320197] (-) TimerEvent: {}
+[10.420349] (-) TimerEvent: {}
+[10.520537] (-) TimerEvent: {}
+[10.620744] (-) TimerEvent: {}
+[10.720951] (-) TimerEvent: {}
+[10.821147] (-) TimerEvent: {}
+[10.921336] (-) TimerEvent: {}
+[11.021530] (-) TimerEvent: {}
+[11.121707] (-) TimerEvent: {}
+[11.221883] (-) TimerEvent: {}
+[11.322060] (-) TimerEvent: {}
+[11.399162] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer Cap 1 Diffuse_001.png\n'}
+[11.422123] (-) TimerEvent: {}
+[11.429410] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Outer_Cap_1_Diffuse.png\n'}
+[11.499355] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead.png\n'}
+[11.522198] (-) TimerEvent: {}
+[11.524254] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Leaf Dead_001.png\n'}
+[11.555770] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse.png\n'}
+[11.584546] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/RGB_Stamen 3 Diffuse_001.png\n'}
+[11.622277] (-) TimerEvent: {}
+[11.628326] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse.png\n'}
+[11.657228] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 2 Diffuse_001.png\n'}
+[11.682818] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse.png\n'}
+[11.713863] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Stamen 4 Diffuse_001.png\n'}
+[11.722359] (-) TimerEvent: {}
+[11.743944] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex Stem Diffuse_001.png\n'}
+[11.822429] (-) TimerEvent: {}
+[11.832381] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae\n'}
+[11.922502] (-) TimerEvent: {}
+[12.022632] (-) TimerEvent: {}
+[12.035262] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/ulex.dae.bak\n'}
+[12.122701] (-) TimerEvent: {}
+[12.222845] (-) TimerEvent: {}
+[12.262039] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/meshes/ulex/Ulex_Stem_Diffuse.png\n'}
+[12.322907] (-) TimerEvent: {}
+[12.338005] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/Pinus_pinaster.sdf\n'}
+[12.338684] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinaster.sdf\n'}
+[12.352308] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/pinus_pinea.sdf\n'}
+[12.363259] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/rocks.sdf\n'}
+[12.364515] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/scot_pine.sdf\n'}
+[12.367376] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/shrub.sdf\n'}
+[12.375346] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/tree_heather.sdf\n'}
+[12.375977] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/ulex.sdf\n'}
+[12.376191] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland.sdf\n'}
+[12.392581] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland2.sdf\n'}
+[12.407044] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/worlds/woodland_rare.sdf\n'}
+[12.422966] (-) TimerEvent: {}
+[12.436455] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/training\n'}
+[12.436562] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/training/train_yolov8.py\n'}
+[12.448427] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/data_collector.py\n'}
+[12.458429] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_converter.py\n'}
+[12.466281] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/inference_node.py\n'}
+[12.484756] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/auto_navigator.py\n'}
+[12.505237] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/lib/mini_bot_pkg/dataset_cleaner.py\n'}
+[12.506536] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/ament_index/resource_index/package_run_dependencies/mini_bot_pkg\n'}
+[12.510634] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/ament_index/resource_index/parent_prefix_path/mini_bot_pkg\n'}
+[12.510950] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.sh\n'}
+[12.511193] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/ament_prefix_path.dsv\n'}
+[12.511432] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.sh\n'}
+[12.511667] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/environment/path.dsv\n'}
+[12.511905] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.bash\n'}
+[12.512474] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.sh\n'}
+[12.512702] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.zsh\n'}
+[12.512938] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/local_setup.dsv\n'}
+[12.513207] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/package.dsv\n'}
+[12.513843] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/ament_index/resource_index/packages/mini_bot_pkg\n'}
+[12.514171] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig.cmake\n'}
+[12.514398] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/cmake/mini_bot_pkgConfig-version.cmake\n'}
+[12.514666] (mini_bot_pkg) StdoutLine: {'line': b'-- Installing: /tmp/build_ws/install/mini_bot_pkg/share/mini_bot_pkg/package.xml\n'}
+[12.516727] (mini_bot_pkg) CommandEnded: {'returncode': 0}
+[12.523036] (-) TimerEvent: {}
+[12.535992] (mini_bot_pkg) JobEnded: {'identifier': 'mini_bot_pkg', 'rc': 0}
+[12.536638] (-) EventReactorShutdown: {}

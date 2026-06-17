@@ -1,0 +1,21 @@
+<sdf version="1.9">
+  <model name="pinus_pinaster">
+    <static>true</static>
+    <link name="pinaster_link">
+    <visual name="Pinus_pinaster">
+    <geometry>
+    <mesh>
+    <uri>meshes/pinus_pinaster/Pinus_Pinaster.dae</uri>
+    </mesh>
+    </geometry>
+    </visual>
+      <collision name="collision">
+        <geometry>
+          <mesh>
+            <uri>meshes/pinus_pinaster/Pinus_Pinaster.dae</uri>
+          </mesh>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
